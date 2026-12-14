@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Downloaded data, caches and third-party code (recreated by reproduce.py)
+/data/
+/cache/
+/third_party/
+/logs/
+
+# Outputs. results/paper/ holds the reference CSVs used in the paper and is tracked.
+/results/*
+!/results/paper/
+/figs/
